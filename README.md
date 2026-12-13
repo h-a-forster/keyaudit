@@ -3,6 +3,8 @@
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-blue.svg)](pyproject.toml)
 
+> **Status: Completed / Frozen.** This negative-result study is complete and frozen; no further runs are planned.
+
 How many answer keys in a multiple-choice LLM benchmark are wrong, and which items are they?
 
 keyaudit tests whether existing per-item model responses (no new model runs, no LLM judge)
